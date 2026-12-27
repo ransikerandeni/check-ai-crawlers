@@ -1,4 +1,4 @@
-# ai-crawler-check
+# check-ai-crawlers
 
 Check whether ChatGPT, Claude and Perplexity can read a website, from the command line.
 
@@ -11,15 +11,25 @@ No dependencies. Needs Node 18 or newer.
 
 ## Usage
 
+Run it straight from GitHub:
+
 ```sh
-npx ai-crawler-check example.com
+npx github:ransikerandeni/check-ai-crawlers example.com
+```
+
+Or clone the repo and run it with Node:
+
+```sh
+git clone https://github.com/ransikerandeni/check-ai-crawlers.git
+cd check-ai-crawlers
+node bin/check-ai-crawlers.js example.com
 ```
 
 Check several sites, or get JSON:
 
 ```sh
-npx ai-crawler-check example.com another-site.com
-npx ai-crawler-check example.com --json
+node bin/check-ai-crawlers.js example.com another-site.com
+node bin/check-ai-crawlers.js example.com --json
 ```
 
 Example output:

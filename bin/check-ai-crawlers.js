@@ -6,13 +6,13 @@ const json = args.includes("--json");
 const sites = args.filter((a) => !a.startsWith("--"));
 
 if (!sites.length || args.includes("--help") || args.includes("-h")) {
-  console.log(`Usage: ai-crawler-check <site> [more sites] [--json]
+  console.log(`Usage: check-ai-crawlers <site> [more sites] [--json]
 
 Checks whether ChatGPT, Claude and Perplexity can read a website:
   1. what robots.txt allows for each AI crawler
   2. whether the site turns away requests sent with AI crawler user agents
 
-Example: npx ai-crawler-check example.com`);
+Example: node bin/check-ai-crawlers.js example.com`);
   process.exit(sites.length ? 0 : 1);
 }
 

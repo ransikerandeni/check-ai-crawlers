@@ -1,0 +1,13 @@
+{
+  "name": "ai-crawler-check",
+  "version": "0.1.0",
+  "description": "Check whether ChatGPT, Claude and Perplexity can read a website: robots.txt rules plus a firewall test with AI crawler user agents.",
+  "type": "module",
+  "bin": { "ai-crawler-check": "bin/ai-crawler-check.js" },
+  "files": ["bin", "lib"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["robots.txt", "ai crawlers", "gptbot", "claudebot", "perplexitybot", "seo", "geo", "chatgpt"],
+  "license": "MIT",
+  "homepage": "https://aivisibilitypack.com"
+}
